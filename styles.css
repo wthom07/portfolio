@@ -1,0 +1,16 @@
+body {
+	background-color: lightgreen;
+	font-family: Arial, sans-serif;
+	padding: 20px
+}
+
+
+p {
+	margin: 10px;
+}
+
+.reverse {
+`	background-color: black;
+	color: white;
+	padding: 5px
+}
